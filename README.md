@@ -2,7 +2,7 @@ I'm a final-year statistics student at Ankara University, graduating in June 202
 
 I'm looking for credit risk, risk analytics and data analyst roles in İstanbul. During the spring 2027 term I can also work three days a week as an intern.
 
-<a href="https://github.com/canbolatomer823-png/nyc-heating-risk-prioritization"><img src="assets/nyc-heating-risk.png" width="100%" alt="On an average day, 34 of the 50 buildings at the top of my model's list had a heating complaint the next day. A simple rule finds 31 and a random pick finds 1."></a>
+<a href="https://canbolatomer823-png.github.io/nyc-heating-risk-prioritization/"><img src="assets/nyc-heating-risk.png" width="100%" alt="On an average day, 34 of the 50 buildings at the top of my model's list had a heating complaint the next day. A simple rule finds 31 and a random pick finds 1."></a>
 
 ### [NYC heating-complaint risk](https://github.com/canbolatomer823-png/nyc-heating-risk-prioritization)
 
